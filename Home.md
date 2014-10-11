@@ -1,9 +1,7 @@
-
 JWM Configuration
 
 Configuration settings for JWM v2.2.
-For JWM v2.1, see JWM v2.1 Configuration. For a list of changes since JWM v2.1, see the JWM v2.2 Release Notes.
-Contents
+
 
 ##Overview
 
@@ -517,7 +515,7 @@ Zero or more IconPath tags may be specified. The text of this tag is assumed to 
 ##Key Bindings
 
 Keyboard bindings in JWM are controlled by the configuration file. For example:
-```
+```xml
 <?xml version="1.0"?>
 <JWM>
   .
