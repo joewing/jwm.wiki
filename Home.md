@@ -609,6 +609,8 @@ Within the Desktops tag the following tags are supported.
         A stretched image.
 -        tile
         A tiled image.
+-       scale
+  A scaled image. Like image, but the aspect ratio of the image is preserved.
 -        command
         A command to be run for setting the background.
 
