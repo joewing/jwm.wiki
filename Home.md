@@ -382,13 +382,13 @@ The TrayStyle tag controls the look of the tray. Within this tag the following t
 **Foreground**
     The default foreground color. See Colors.
 
-**    ActiveBackground**
+**ActiveBackground**
     The default active background color for items on the tray. See Colors.
 
-**    ActiveForeground**
+**ActiveForeground**
     The default active foreground color for items on the tray. See Colors.
 
-**    Opacity**
+**Opacity**
     The opacity of the window. This is a floating point value between 0.0 and 1.0. Note that a composite manager, such as xcompmgr, is required for this.
 
 
@@ -401,79 +401,79 @@ The TaskListStyle tag controls the look of task lists. This tag supports the fol
 
 Within this tag the following tags are supported:
 
-**    Font**
+**Font**
     The font used for program names. Inherited from TrayStyle by default. See Fonts.
 
-**    Foreground**
+**Foreground**
     The foreground color of the task list. Inherited from TrayStyle by default. See Colors.
 
-**    Background**
+**Background**
     The background color of the task list. Gradients are supported. Inherited from TrayStyle by default. See Colors.
 
-**    ActiveForeground**
+**ActiveForeground**
     The foreground color of an active item on the task list. Inherited from TrayStyle by default. See Colors.
 
-**    ActiveBackground**
+**ActiveBackground**
     The background color of an active item on the task list. Gradients are supported. Inherited from TrayStyle by default. See Colors.
 
 ###Tray Button Style
 
 The TrayButtonStyle tag controls the look of tray buttons on the tray. Within this tag, the following tags are supported.
 
-**    Font**
+**Font**
     The font used for tray button labels. Inherited from TrayStyle by default. See Fonts.
 
-**    Foreground**
+**Foreground**
     The foreground color for tray button labels. Inherited from TrayStyle by default. See Colors.
 
-**    Background**
+**Background**
     The background color of tray buttons. Gradients are supported. Inherited from TrayStyle by default. See Colors.
 
-**    ActiveForeground**
+**ActiveForeground**
     The foreground color of pressed tray buttons. Inherited from TrayStyle by default. See Colors.
 
-**    ActiveBackground**
+**ActiveBackground**
     The background color of pressed tray buttons. Gradients are supported. Inherited from TrayStyle by default. See Colors.
 
 ###Pager Style
 
 The PagerStyle tag controls the look of pagers on the tray. Within this tag, the following tags are supported.
 
-**    Outline**
+**Outline**
     The color of the outline around windows shown in the pager. See Colors.
 
-**    Foreground**
+**Foreground**
     The color of inactive windows shown in the pager. See Colors.
 
-**    Background**
+**Background**
     The background of inactive desktops shown in the pager. See Colors.
 
-**    ActiveForeground**
+**ActiveForeground**
     The color of active windows shown in the pager. See Colors.
 
-**    ActiveBackground**
+**ActiveBackground**
     The color of active desktops shown in the pager. See Colors.
 
 ###Menu Style
 
 The MenuStyle tag controls the look of menus in JWM (this includes the root menu and window menus). Within this tag the following tags are supported:
 
-**    Font**
+**Font**
     The font used on menus. See Fonts.
 
-**    Foreground**
+**Foreground**
     The text color of inactive menu items. See Colors.
 
-**    Background**
+**Background**
     The background color of inactive menu items. See Colors.
 
-**    ActiveForeground**
+**ActiveForeground**
     The text color of active menu items. See Colors.
 
-**    ActiveBackground**
+**ActiveBackground**
     Text background color of active menu items. Gradients are supported. See Colors.
 
-**    Opacity**
+**Opacity**
     The opacity of the window. This is a floating point value between 0.0 and 1.0. Note that a composite manager, such as xcompmgr, is required for this.
 
 ###Popup Style
@@ -487,16 +487,16 @@ The PopupStyle tag controls the look of popup windows such as those shown when t
 
 Within this tag the following tags are supported:
 
- **   Font**
+ **Font**
     The font to use. See Fonts.
 
-**    Outline**
+**Outline**
     The outline color of the window. See Colors.
 
-**    Foreground**
+**Foreground**
     The text color. See Colors.
 
-**    Background**
+**Background**
     The background color of the window. See Colors.
 
 
@@ -598,7 +598,7 @@ Virtual desktops are controlled with the Desktops tag. Within this tag the follo
 
 Within the Desktops tag the following tags are supported.
 
-**    Background**
+**Background**
     The default background for desktops. The type attribute determines the type of background and the text contained within this tag is the value. Valid types are:
 
 -        solid
@@ -614,7 +614,7 @@ Within the Desktops tag the following tags are supported.
 -        command
         A command to be run for setting the background.
 
-**    Desktop**
+**Desktop**
     Desktop-specific data. The name attribute may be specified to name the desktop (the default is the desktop number). Within this tag, a Background tag may be specified for a desktop-specific background. See Background above for more information.
 
 Other Settings
